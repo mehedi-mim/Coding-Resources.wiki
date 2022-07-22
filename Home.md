@@ -3,3 +3,4 @@
 3.  [Category Problems By -Morass-](https://codeforces.com/blog/-Morass-)
 4.  [Beginners Guid](https://codeforces.com/blog/entry/80418)
 5.  [Some Tricks](https://codeforces.com/blog/entry/84150)
+6.  [Sum of all subarray calculation](https://www.youtube.com/watch?v=96xV80pvU6c)
