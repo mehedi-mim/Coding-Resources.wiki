@@ -5,3 +5,4 @@
 5.  [Some Tricks](https://codeforces.com/blog/entry/84150)
 6.  [Sum of all subarrays calculations](https://www.youtube.com/watch?v=96xV80pvU6c)
 7.  [KMP](https://www.youtube.com/watch?v=GTJr8OvyEVQ)
+8.  [KMP from shafayet blog](https://www.shafaetsplanet.com/?p=3209)
