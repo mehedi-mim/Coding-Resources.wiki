@@ -7,8 +7,8 @@
 7. Sparse table
 8. Sliding window
 9. Digit dp
-10.Dp without solution printing
-11.BigMOD problems
-12.Monotonic stack
-13.Bellmen ford algorithm
-14.Trie
+10. Dp without solution printing
+11. BigMOD problems
+12. Monotonic stack
+13. Bellmen ford algorithm
+14. Trie
