@@ -7,3 +7,4 @@
 7.  [KMP](https://www.youtube.com/watch?v=GTJr8OvyEVQ)
 8.  [KMP from shafayet blog](https://www.shafaetsplanet.com/?p=3209)
 9.  [Z-function](https://cp-algorithms.com/string/z-function.html#efficient-algorithm-to-compute-the-z-function)
+10. [KMP+DP](https://www.youtube.com/watch?v=S_4il_1M52Y)
